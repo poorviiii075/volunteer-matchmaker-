@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "student_name": "poorvi12",
+    "student_email": "25ETIS411075@msruas.ac.in",
+    "ngo_id": 4,
+    "ngo_name": "Code & Care Youth Collective",
+    "interests": [
+      "animal-care",
+      "environment"
+    ],
+    "submitted_at": "2026-12-05T06:37:27.600133Z",
+    "status": "Accepted"
+  },
+  {
+    "id": 2,
+    "student_name": "poorvi",
+    "student_email": "poorvi.s.somashekar@gmail.com",
+    "ngo_id": 1,
+    "ngo_name": "Green Roots Initiative",
+    "interests": [],
+    "submitted_at": "2026-12-05T06:59:50.506003+00:00",
+    "status": "Pending"
+  },
+  {
+    "id": 3,
+    "student_name": "poorvi",
+    "student_email": "poorvipanmadlishekar@gmail.com",
+    "ngo_id": 3,
+    "ngo_name": "Paws & Claws Sanctuary",
+    "interests": [
+      "ani",
+      "animal-care"
+    ],
+    "skills": [
+      "teaching"
+    ],
+    "event_date": "2026-12-09",
+    "status": "Flagged",
+    "submitted_at": "2026-12-05T08:04:18.163143+00:00"
+  }
+]
